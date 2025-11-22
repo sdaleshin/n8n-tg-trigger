@@ -1,0 +1,8 @@
+{
+  "api_id": 123456,
+  "api_hash": "your_telegram_api_hash",
+  "sessionFilePath": "./telegram-session.txt",
+  "chatIds": ["111111", "222222"],
+  "webhookUrl": "https://your-n8n-instance.com/webhook/telegram"
+}
+

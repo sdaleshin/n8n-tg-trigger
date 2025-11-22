@@ -1,0 +1,10 @@
+src/
+coverage/
+node_modules/
+*.test.ts
+jest.config.js
+tsconfig.json
+.gitignore
+config.example.json
+telegram-session.txt
+
